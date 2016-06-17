@@ -19,8 +19,8 @@ Un el pre-informe del Trabajo Final se puede estructurar de la siguiente manera:
    - Alcance y restricciones.
 
 5. Metodología (cómo se va a realizar)
- - Personas.
-  - Proceso.
+   - Personas.
+   - Proceso.
    - Materiales necesarios.
    - Lugar de trabajo.
    - Método de validación.
