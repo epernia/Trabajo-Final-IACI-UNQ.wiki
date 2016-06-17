@@ -2,7 +2,3 @@
 
 ## Estructura
 
-
-
-
-# Informe de Trabajo Final IACI UNQ
