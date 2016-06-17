@@ -7,25 +7,25 @@ Un el pre-informe del Trabajo Final se puede estructurar de la siguiente manera:
 1. Título del Trabajo Final
 
 2. Marco temático 
-- Tema del Trabajo Final.
-- Estado actual del tema (estado del arte).
+   - Tema del Trabajo Final.
+   - Estado actual del tema (estado del arte).
 
 3. Justificación del tema seleccionado
-- Problemática a mejorar o solucionar.
-- Requerimientos de la solución.
+   - Problemática a mejorar o solucionar.
+   - Requerimientos de la solución.
 
 4. Objetivos
-- Entregables medibles.
-- Alcance y restricciones.
+   - Entregables medibles.
+   - Alcance y restricciones.
 
 5. Metodología (cómo se va a realizar)
-- Personas.
-- Proceso.
-- Materiales necesarios.
-- Lugar de trabajo.
-- Método de validación.
+   - Personas.
+   - Proceso.
+   - Materiales necesarios.
+   - Lugar de trabajo.
+   - Método de validación.
 
 6. Cronograma sugerido
-- Un estimativo de como va a lograr las tareas planteadas en objetivos, puede realizarse en forma de diagrama de Gantt.
+   - Un estimativo de como va a lograr las tareas planteadas en objetivos, puede realizarse en forma de diagrama de Gantt.
 
 7. Espacio para Firma del director y/o co-director y el director de carrera.
