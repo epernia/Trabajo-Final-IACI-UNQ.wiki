@@ -4,7 +4,11 @@
 
 Un el pre-informe del Trabajo Final se puede estructurar de la siguiente manera:
 
-1. Título del Trabajo Final
+1. Carátula.
+   - Univerisdad.
+   - Título del Trabajo Final.
+   - Alumno y legajo.
+   - Director y co-director.
 
 2. Marco temático 
    - Tema del Trabajo Final.
@@ -29,5 +33,11 @@ Un el pre-informe del Trabajo Final se puede estructurar de la siguiente manera:
    - Un estimativo de como va a lograr las tareas planteadas en objetivos, puede realizarse en forma de diagrama de Gantt.
 
 7. Espacio para Firma del director y/o co-director y el director de carrera.
+
+### Ejemplos
+
+
+
+## Presentación
 
 El pre-informe debe acompañarse de una carta cuya estructura se encuentra definida en el [Reglamento del Trabajo Final de IACI](http://iaci.unq.edu.ar/archivos/Rcd%20CyT-114-11.pdf).
