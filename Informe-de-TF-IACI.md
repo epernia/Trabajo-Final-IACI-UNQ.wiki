@@ -16,7 +16,7 @@ i. Resultados
 j. Conclusiones
 k. Referencia bibliográfica
 
-<<Documento en construcción>>
+`Documento en construcción`
 
 1. .
    - .
